@@ -1,0 +1,16 @@
+{
+  "name": "okou-planet-patrol",
+  "version": "1.0.0",
+  "description": "A rotary arcade game for the M5Stack Dial",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bingjiez666/okou-planet-patrol.git"
+  },
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "test": "node --test tests/*.test.js"
+  }
+}
